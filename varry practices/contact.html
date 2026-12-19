@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Loleza Girls Secondary School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <span><strong>NECTA Centre:</strong> S0211 (School) | P0211 (Private)</span>
+    <span><strong>Location:</strong> Ghana Ward, Mbeya City Council, Tanzania</span>
+    <span><strong>Tel:</strong> +255 25 250 2077</span>
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <div class="crest">LGSS</div>
+        <div class="brand-text">
+          <h1>Loleza Girls Secondary School</h1>
+          <p>Est. 1948 &bull; Mbeya, Tanzania</p>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="news-gallery.html">News &amp; Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-banner">
+      <h1>Contact School Administration</h1>
+      <p>Get in touch with the Headmistress's office for admissions, certificates, or official inquiries.</p>
+    </div>
+
+    <section>
+      <div class="two-col">
+        <div class="card-panel">
+          <h3>Official Contact Details</h3>
+          <ul class="info-list">
+            <li><span>Postal Address</span> <strong>P.O. Box 95, Mbeya, Tanzania</strong></li>
+            <li><span>Physical Location</span> <strong>Ghana Ward, Mbeya City Council</strong></li>
+            <li><span>Main Landline</span> <strong>+255 25 250 2077</strong></li>
+            <li><span>Administration Office</span> <strong>+255 764 818 574</strong></li>
+            <li><span>Deputy Head Office</span> <strong>+255 758 267 648</strong></li>
+            <li><span>NECTA Centre Codes</span> <strong>S0211 (School) / P0211 (Private)</strong></li>
+            <li><span>Visiting &amp; Office Hours</span> <strong>Mon – Fri: 08:00 – 17:00 EAT</strong></li>
+          </ul>
+
+          <div style="margin-top: 1.5rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--border);">
+            <iframe
+              title="Loleza Girls Secondary School Map"
+              src="https://openstreetmap.org"
+              style="width: 100%; height: 220px; border: 0;"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="card-panel">
+          <h3>Send an Inquiry Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" placeholder="e.g., Neema Mwakipesile" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number or Email</label>
+              <input type="text" id="phone" placeholder="e.g., +255 7XX XXX XXX" required />
+            </div>
+            <div class="form-group">
+              <label for="topic">Inquiry Category</label>
+              <select id="topic">
+                <option value="admissions">Form I / Form V Joining Instructions</option>
+                <option value="academics">Academic Transcripts &amp; Certificates</option>
+                <option value="private">Private Candidates Centre (P0211)</option>
+                <option value="alumni">Alumni &amp; School Partnerships</option>
+                <option value="general">General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Write your message to Loleza Girls Secondary School..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            <div id="formStatus" class="status-msg">
+              Thank you! Your message has been logged. For urgent matters, please call +255 25 250 2077 during office hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Loleza Girls Secondary School</h4>
+        <p>Public Girls' O-Level &amp; A-Level Boarding School located in Ghana Ward, Mbeya City Council, Tanzania.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home &amp; Profile</a></li>
+          <li><a href="academics.html">Academics &amp; Results</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="joining-instructions.html">Printable Joining Form</a></li>
+          <li><a href="news-gallery.html">News &amp; Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official Education Portals</h4>
+        <ul>
+          <li><a href="https://necta.go.tz" target="_blank" rel="noopener">NECTA Official Website</a></li>
+          <li><a href="https://tamisemi.go.tz" target="_blank" rel="noopener">PO-RALG (TAMISEMI)</a></li>
+          <li><a href="https://moe.go.tz" target="_blank" rel="noopener">Ministry of Education</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Loleza Girls Secondary School (S0211) &bull; P.O. Box 95, Mbeya, Tanzania.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
